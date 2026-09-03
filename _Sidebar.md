@@ -8,5 +8,6 @@
 **Desenvolvimento**
 - [[Manual Tecnico]]
 - [[Funcionalidades]]
+- [[Endpoints da API]]
 - [[Referencia de Comandos]]
 - [[Guia Permissoes Nova Pagina]]

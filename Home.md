@@ -40,7 +40,8 @@ Este é um dos dois repositórios do projeto:
 **Para quem desenvolve no sistema:**
 - [[Manual Tecnico]] — arquitetura, fluxos de pull/push, estrutura das tabelas de sync, convenções de código
 - [[Funcionalidades]] — referência de tudo que já está implementado, funcionalidade por funcionalidade
-- [[Referencia de Comandos]] — todo comando CLI, npm script e endpoint HTTP do sistema
+- [[Endpoints da API]] — todos os endpoints HTTP (sync, admin, API REST/JWT, web UI do cliente), com parâmetros e exemplos de curl
+- [[Referencia de Comandos]] — scripts CLI, npm scripts e variáveis de ambiente
 - [[Guia Permissoes Nova Pagina]] — como adicionar uma página nova ao dashboard e liberar acesso só para planos/roles específicos
 
 ---
